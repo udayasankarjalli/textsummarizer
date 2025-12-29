@@ -1,0 +1,7 @@
+[2025-12-29 19:13:37,573: INFO: main: stage Data Ingestion stage initiated]
+[2025-12-29 19:13:37,580: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2025-12-29 19:13:37,583: INFO: common: yaml file: params.yaml loaded successfully]
+[2025-12-29 19:13:37,586: INFO: common: created directory at: artifacts]
+[2025-12-29 19:13:37,586: INFO: common: created directory at: artifacts/data_ingestion]
+[2025-12-29 19:13:44,075: INFO: data_ingestion: File is downloaded]
+[2025-12-29 19:13:44,474: INFO: main: Stage Data Ingestion stage Completed]
